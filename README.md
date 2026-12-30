@@ -2,8 +2,6 @@
 
 Message timing for AI chat agents. It waits until the person has finished typing, answers once, sends the answer in parts, and stops if they write again.
 
-[Українською](README.uk.md)
-
 ![Two chats side by side. A typical bot answers three short messages three times. With chat-pacing the bot waits, shows typing and answers once](assets/demo.gif)
 
 <sub>The replies are examples. The chat-pacing timing is a real recording, shown at 3× speed.</sub>
